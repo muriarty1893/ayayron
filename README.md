@@ -1,5 +1,11 @@
 # Ayayron
 
+[![CI](https://github.com/muriarty1893/ayayron/actions/workflows/ci.yml/badge.svg)](https://github.com/muriarty1893/ayayron/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2e7d4f.svg)](LICENSE)
+![Go](https://img.shields.io/badge/Go-00add8?logo=go&logoColor=white)
+![Wails v2](https://img.shields.io/badge/Wails-v2-df0000)
+![Platforms](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-555)
+
 A cross-platform desktop GUI for the [setup-dev-environment](https://github.com/kartalbas/setup-dev-environment) scripts. On a fresh OS install, open Ayayron, pick your tool categories or a preset profile, and it runs the appropriate shell/PowerShell script for you — streaming live output while it works.
 
 ## Features
@@ -93,6 +99,13 @@ cp /path/to/setup-dev-environment/setup-dev-environment-ubuntu.config internal/s
 wails build   # re-embeds updated scripts
 ```
 
+## Contributing
+
+Bug reports and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first; for
+security problems see [SECURITY.md](SECURITY.md).
+
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT, see [LICENSE](LICENSE). The bundled scripts in `internal/scripts/files/` come from
+[kartalbas/setup-dev-environment](https://github.com/kartalbas/setup-dev-environment) (MIT, © 2024 kartalbas);
+their license is in [internal/scripts/files/LICENSE](internal/scripts/files/LICENSE).
